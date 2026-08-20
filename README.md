@@ -1,8 +1,8 @@
 # knote
 
-**Terminal Knowledge Base + LLM** —— 一个 Obsidian 风格的终端知识库，带双向链接与 LLM 对话（RAG）。
+**终端知识库 + LLM 助手**（Python + [Textual](https://textual.textualize.io/)）
 
-基于 Python + [Textual](https://textual.textualize.io/)。设计依据见同目录《TUI 界面与交互设计文档》与《knote 交互文档》。
+knote 是一个 Obsidian 风格的双向链接知识库：笔记以 Markdown 存储，支持 `[[wikilink]]` 书写与自动补全，右侧栏实时展示出链与反向链接，并附标签与 YAML 元数据。内置 BM25 全文检索、命令面板与 Vim 式键位，全键盘可操作。对话采用检索增强生成（RAG）：自动召回相关笔记并标注引用，支持 `@` 手动引用、回复存为笔记。每个界面操作均有对应 CLI 子命令，便于脚本化与集成。
 
 ## 功能
 
