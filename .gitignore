@@ -29,6 +29,10 @@ venv/
 .knote/
 config.local.toml
 
+# Design docs (not published)
+TUI界面与交互设计文档.md
+knote交互文档.md
+
 # OS
 Thumbs.db
 .DS_Store
