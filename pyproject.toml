@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "knote"
+version = "0.1.0"
+description = "knote — Terminal Knowledge Base + LLM"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=1.0",
+    "httpx>=0.27",
+    "PyYAML>=6.0",
+    "markdown-it-py>=3.0",
+]
+
+[project.scripts]
+knote = "knote.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["knote*"]
+
+[tool.setuptools.package-data]
+knote = ["*.tcss"]
