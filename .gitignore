@@ -18,7 +18,16 @@ venv/
 .smoke-chat/
 .smoke-ui/
 .smoke-acc/
+.smoke-p1/
+.smoke-xdg/
 .dbg/
+.gt/
+
+# Secrets & local config (may contain api_key)
+.env
+.env.*
+.knote/
+config.local.toml
 
 # OS
 Thumbs.db
